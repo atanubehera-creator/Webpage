@@ -45,3 +45,8 @@ header.top nav a:hover,header.top nav a.on{color:#fff;border-color:var(--acc)}
 
 footer{background:var(--main);color:#cfe3e0;font-size:14px;padding:22px 0}
 footer a{color:#fff}
+
+/* team photos: put files in the images folder, e.g. images/niti-kumari.jpg */
+.ph{position:relative;width:96px;height:96px;border-radius:50%;overflow:hidden;background:var(--soft);margin-bottom:14px;display:grid;place-items:center}
+.ph span{font-weight:700;font-size:28px;color:var(--main)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
